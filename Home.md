@@ -44,14 +44,14 @@ BrewedForce will have both a recommendations section for users to share location
 
 ### Day 2
   - Set up AWS - **Eugene**
+  - Integrate Google Maps API - **Mark**
   - Seed initial data - **Kun Hee**
   - Check user auth
   - Check saved data
   - Build calculator
 
 ### Day 3
-  - Integrate Google Maps API - **Mark**
-  - Build out views for reviews
+  - Build out reviews
 
 ### Day 4
   - Delegation of duties after team meeting
